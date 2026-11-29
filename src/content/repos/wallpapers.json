@@ -3,7 +3,7 @@
 	"name": "Wallpapers",
 	"url": "https://github.com/rose-pine/wallpapers",
 	"category": "system",
-	"updatedAt": "2026-10-23T15:39:33Z",
+	"updatedAt": "2026-11-28T15:59:09Z",
 	"contributors": [
 		{
 			"name": "ThatOneCalculator",
@@ -29,6 +29,11 @@
 			"name": "kelpwave",
 			"url": "https://github.com/kelpwave",
 			"image": "https://avatars.githubusercontent.com/u/108518033?v=4"
+		},
+		{
+			"name": "whyevery",
+			"url": "https://github.com/whyevery",
+			"image": "https://avatars.githubusercontent.com/u/294159133?v=4"
 		},
 		{
 			"name": "neyfua",
@@ -74,11 +79,6 @@
 			"name": "vidy007",
 			"url": "https://github.com/vidy007",
 			"image": "https://avatars.githubusercontent.com/u/116507430?v=4"
-		},
-		{
-			"name": "whyevery",
-			"url": "https://github.com/whyevery",
-			"image": "https://avatars.githubusercontent.com/u/294159133?v=4"
 		}
 	],
 	"tags": []
