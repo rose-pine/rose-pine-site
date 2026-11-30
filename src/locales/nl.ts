@@ -3,6 +3,7 @@ import { defineLocale } from "../utilities/i18n";
 export default defineLocale({
 	config: {
 		name: "Nederlands",
+		flag: "🇳🇱",
 	},
 	translations: {
 		"nav.home": "Naar huis",

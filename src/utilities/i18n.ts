@@ -5,6 +5,7 @@ import { objectKeys } from "./object";
 
 export type LocaleConfig = {
 	name: string;
+	flag: string; // flag emoji
 	dir?: "ltr" | "rtl";
 };
 

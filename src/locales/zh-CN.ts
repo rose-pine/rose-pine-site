@@ -3,6 +3,7 @@ import { defineLocale } from "../utilities/i18n";
 export default defineLocale({
 	config: {
 		name: "简体中文",
+		flag: "🇨🇳",
 	},
 	translations: {
 		"nav.home": "主页面",

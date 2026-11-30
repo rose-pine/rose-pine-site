@@ -4,7 +4,6 @@ import Avatar from "../../../components/avatar.svelte";
 import { CalendarIcon, EditIcon } from "../../../components/icons";
 import Page from "../../../layouts/page.astro";
 import {
-	buildDisplayNames,
 	defaultLocale,
 	formatDate,
 	isLocale,
@@ -48,7 +47,6 @@ const uiLocale = isLocale(locale) ? locale : defaultLocale;
 const uiDir = languages[uiLocale].dir;
 let t = useTranslations(uiLocale);
 let translatePath = useTranslatedPath(uiLocale);
-let languageNames = buildDisplayNames(uiLocale);
 
 const { page } = Astro.props;
 const { locale: contentLocale } = parseLocalisedId(page.id);
@@ -70,7 +68,6 @@ const availableLanguages = translatedLocales
 	.filter((code) => code !== contentLocale)
 	.map((code) => ({
 		name: languages[code].name,
-		localisedName: languageNames.of(code) ?? languages[code].name,
 		url: useTranslatedPath(code)(`/create/${slug}`),
 	}));
 
@@ -171,9 +168,6 @@ const updatedAt = formatDate(page.data.updatedAt, uiLocale);
 								<>
 									<a href={language.url} class="link">
 										{language.name}
-										{language.name !== language.localisedName && (
-											<> ({language.localisedName})</>
-										)}
 									</a>
 									{index < availableLanguages.length - 1 && <span>, </span>}
 								</>

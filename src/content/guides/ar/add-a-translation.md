@@ -33,7 +33,9 @@ updatedAt: 2026-06-18T12:00:00-06:00
   export default defineLocale({
     config: {
 -     name: "English",
+-     name: "🇬🇧",
 +     name: "Sindarin",
++     flag: "🧝‍♀️",
     },
     translations: {
 -     "nav.language": "Language",

@@ -35,7 +35,9 @@ Kopiere die englische Sprachdatei und benenne sie mit deinem Sprachkürzel:
   export default defineLocale({
     config: {
 -     name: "English",
+-     name: "🇬🇧",
 +     name: "Sindarin",
++     flag: "🧝‍♀️",
     },
     translations: {
 -     "nav.language": "Language",

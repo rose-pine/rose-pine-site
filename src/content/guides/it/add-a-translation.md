@@ -33,7 +33,9 @@ Aggiorna `name` all'interno di `config` con il nome della tua lingua, poi aggiun
   export default defineLocale({
     config: {
 -     name: "English",
+-     name: "🇬🇧",
 +     name: "Sindarin",
++     flag: "🧝‍♀️",
     },
     translations: {
 -     "nav.language": "Language",

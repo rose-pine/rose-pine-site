@@ -4,7 +4,6 @@ import BadgeIcon from "../assets/badge.svg";
 import { getRecentRepos, getSortedRepos } from "../utilities/repos";
 import palette from "../data/palette.json";
 import {
-	buildDisplayNames,
 	getLocaleFromUrl,
 	getUrlWithoutLocale,
 	languages,
@@ -13,13 +12,12 @@ import {
 } from "../utilities/i18n";
 import CommandMenu, { type Group } from "./command-menu.svelte";
 import Dropdown from "./dropdown.svelte";
-import { LanguagesIcon, SparklesIcon } from "./icons";
+import { ChevronDownIcon, LanguagesIcon, SparklesIcon } from "./icons";
 import { objectEntries } from "../utilities/object";
 
 let locale = getLocaleFromUrl(Astro.url);
 let t = useTranslations(locale);
 let translatePath = useTranslatedPath(locale);
-let languageNames = buildDisplayNames(locale);
 
 const [sortedRepos, recentRepos] = await Promise.all([
 	getSortedRepos(),
@@ -225,20 +223,14 @@ let defaultGroups: Group[] = [
 
 				<ul>
 					{
-						objectEntries(languages).map(([lang, { name }]) => {
-							let localisedName = languageNames.of(lang) ?? name;
+						objectEntries(languages).map(([lang, { name, flag }]) => {
 							return (
 								<li>
 									<a
 										aria-current={locale === lang ? "true" : undefined}
 										href={translatePath(getUrlWithoutLocale(Astro.url), lang)}
 									>
-										<div class="flex flex-col flex-wrap">
-											{name}
-											{name.toLowerCase() !== localisedName.toLowerCase() && (
-												<div class="text-xs text-subtle">{localisedName}</div>
-											)}
-										</div>
+										{flag} {name}
 									</a>
 								</li>
 							);

@@ -3,6 +3,7 @@ import { defineLocale } from "../utilities/i18n";
 export default defineLocale({
 	config: {
 		name: "한국어",
+		flag: "🇰🇷",
 	},
 	translations: {
 		"nav.home": "홈",
