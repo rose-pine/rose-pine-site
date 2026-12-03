@@ -1,0 +1,20 @@
+{
+	"type": "official",
+	"name": "hyprlock",
+	"category": "system",
+	"url": "https://github.com/rose-pine/hyprlock",
+	"tags": [],
+	"contributors": [
+		{
+			"name": "xuprcat",
+			"url": "https://github.com/xuprcat",
+			"image": "https://avatars.githubusercontent.com/u/206529224?v=4"
+		},
+		{
+			"name": "mvllow",
+			"url": "https://github.com/mvllow",
+			"image": "https://avatars.githubusercontent.com/u/1474821?v=4"
+		}
+	],
+	"updatedAt": "2026-12-02T07:46:10Z"
+}
