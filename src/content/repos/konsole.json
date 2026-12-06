@@ -3,7 +3,7 @@
 	"name": "Konsole",
 	"url": "https://github.com/rose-pine/konsole",
 	"category": "terminal",
-	"updatedAt": "2025-11-05T14:46:44Z",
+	"updatedAt": "2026-12-06T04:30:27Z",
 	"tags": ["terminal-emulator"],
 	"contributors": [
 		{
@@ -15,6 +15,11 @@
 			"name": "ThatOneCalculator",
 			"url": "https://github.com/ThatOneCalculator",
 			"image": "https://avatars.githubusercontent.com/u/44733677?v=4"
+		},
+		{
+			"name": "sleepybuildings",
+			"url": "https://github.com/sleepybuildings",
+			"image": "https://avatars.githubusercontent.com/u/1812536?v=4"
 		},
 		{
 			"name": "ashbork",
