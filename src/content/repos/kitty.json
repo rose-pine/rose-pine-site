@@ -3,7 +3,7 @@
 	"name": "kitty",
 	"url": "https://github.com/rose-pine/kitty",
 	"category": "terminal",
-	"updatedAt": "2025-11-05T14:46:43Z",
+	"updatedAt": "2026-12-06T17:11:57Z",
 	"tags": ["terminal-emulator"],
 	"contributors": [
 		{
@@ -15,6 +15,11 @@
 			"name": "ThatOneCalculator",
 			"url": "https://github.com/ThatOneCalculator",
 			"image": "https://avatars.githubusercontent.com/u/44733677?v=4"
+		},
+		{
+			"name": "haruka-7",
+			"url": "https://github.com/haruka-7",
+			"image": "https://avatars.githubusercontent.com/u/1431205?v=4"
 		}
 	]
 }
