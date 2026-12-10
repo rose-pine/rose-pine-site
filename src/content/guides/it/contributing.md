@@ -79,6 +79,11 @@ This policy relies on trust and the help of our maintainers. It does _not_
 guarantee that no AI-assisted code or prose exists in the project, but aims to
 discourage and prevent further AI-assisted contributions.
 
+New official repositories from existing members are mostly exempt from the
+above. Existing official repositories have some leniency for the original
+maintainer—we want to encourage quality contributions and do not want to
+remove freedoms after transferring your own repo into the organisation.
+
 ## Grazie
 
 Grazie per il tuo supporto e buon lavoro! 🌸
