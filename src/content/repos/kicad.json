@@ -1,0 +1,15 @@
+{
+	"type": "official",
+	"name": "kicad",
+	"category": "none",
+	"url": "https://github.com/rose-pine/kicad",
+	"tags": ["eda", "kicad", "pcb"],
+	"contributors": [
+		{
+			"name": "quentinlintz",
+			"url": "https://github.com/quentinlintz",
+			"image": "https://avatars.githubusercontent.com/u/98997219?v=4"
+		}
+	],
+	"updatedAt": "2026-12-10T03:23:32Z"
+}
