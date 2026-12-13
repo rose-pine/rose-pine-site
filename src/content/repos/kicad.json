@@ -1,9 +1,9 @@
 {
 	"type": "official",
-	"name": "kicad",
-	"category": "none",
+	"name": "KiCad",
+	"category": "editor",
 	"url": "https://github.com/rose-pine/kicad",
-	"tags": ["eda", "kicad", "pcb"],
+	"tags": ["eda", "pcb"],
 	"contributors": [
 		{
 			"name": "quentinlintz",
