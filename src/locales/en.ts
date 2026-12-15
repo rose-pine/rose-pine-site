@@ -82,5 +82,8 @@ export default defineLocale({
 		"submit.form.link_label": "Link to repository",
 		"submit.form.category_label": "Category",
 		"submit.form.primary_action": "Submit",
+
+		"security.title": "Security",
+		"security.description": "Stay safe and stay vigilant.",
 	},
 });

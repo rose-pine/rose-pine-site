@@ -1,0 +1,44 @@
+---
+import IntroSection from "../../components/intro-section.astro";
+import Page from "../../layouts/page.astro";
+import { useTranslations, withLocalePaths } from "../../utilities/i18n";
+
+export async function getStaticPaths() {
+	return await withLocalePaths();
+}
+
+let { locale = "en" } = Astro.params;
+let t = useTranslations(locale);
+---
+
+<Page title={t("security.title")} description={t("security.description")}>
+	<IntroSection
+		headline={t("security.title")}
+		subheadline={t("security.description")}
+	/>
+
+	<section class="animate-enter wrapper" style="--stagger: 3">
+		<article class="prose">
+			<h2>The nature of open-source</h2>
+			<p>
+				Rosé Pine has many contributors and members who maintain repositories
+				within the organisation. Accounts can be compromised and malicious
+				changes may go unnoticed. Before using project files, we recommend some
+				standard precautions:
+			</p>
+
+			<ul>
+				<li>Read installation scripts and commands before running them.</li>
+				<li>Be cautious with commands that ask for elevated permissions.</li>
+				<li>Review copied code, such as themes, before applying it.</li>
+			</ul>
+
+			<h2>Reporting security issues</h2>
+			<p>
+				Send any findings or concerns to <a
+					href="mailto:security@rosepinetheme.com">security@rosepinetheme.com</a
+				>.
+			</p>
+		</article>
+	</section>
+</Page>
