@@ -35,10 +35,7 @@ export const languages = Object.fromEntries(
 			translations: mod.default.translations,
 		},
 	]),
-) as Record<
-	Locale,
-	{ name: string; dir: "ltr" | "rtl"; translations: Partial<Translations> }
->;
+) as Record<Locale, LocaleConfig & { translations: Partial<Translations> }>;
 
 export const buildDisplayNames = (locale: Locale) =>
 	new Intl.DisplayNames([locale, "en"], {
