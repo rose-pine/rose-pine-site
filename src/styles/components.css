@@ -166,7 +166,7 @@
 	}
 
 	.card .card-description {
-		color: var(--color-subtle);
+		color: var(--color-text);
 		font-size: var(--_description-font-size);
 		line-height: var(--_description-line-height);
 	}
