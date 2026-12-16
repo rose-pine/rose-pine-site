@@ -1,0 +1,15 @@
+{
+	"type": "official",
+	"name": "rose-pine-lxqt",
+	"category": "none",
+	"url": "https://github.com/rose-pine/rose-pine-lxqt",
+	"tags": ["lxqt", "lxqt-theme"],
+	"contributors": [
+		{
+			"name": "hridyansx",
+			"url": "https://github.com/hridyansx",
+			"image": "https://avatars.githubusercontent.com/u/79190078?v=4"
+		}
+	],
+	"updatedAt": "2026-12-15T23:08:26Z"
+}
