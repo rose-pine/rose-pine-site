@@ -22,6 +22,11 @@
 		-webkit-user-select: none;
 		user-select: none;
 
+		&[disabled] {
+			opacity: 50%;
+			cursor: not-allowed !important;
+		}
+
 		&.button-full {
 			width: 100%;
 			justify-content: center;

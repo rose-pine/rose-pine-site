@@ -12,7 +12,7 @@ import {
 } from "../utilities/i18n";
 import CommandMenu, { type Group } from "./command-menu.svelte";
 import Dropdown from "./dropdown.svelte";
-import { LanguagesIcon, SparklesIcon } from "./icons";
+import { LanguagesIcon, SearchIcon, SparklesIcon } from "./icons";
 import { objectEntries } from "../utilities/object";
 
 let locale = getLocaleFromUrl(Astro.url);
@@ -202,7 +202,7 @@ let defaultGroups: Group[] = [
 		<a
 			href={translatePath("/")}
 			title={t("nav.home")}
-			class="flex shrink-0 items-center gap-1.5 pr-0.5 font-serif text-lg font-medium tracking-tight whitespace-nowrap italic sm:gap-3 sm:text-xl"
+			class="flex shrink-0 items-center gap-1.5 pr-0.5 font-serif font-medium tracking-tight whitespace-nowrap italic sm:gap-3 sm:text-xl"
 		>
 			<BadgeIcon class="size-(--insignia-size) shrink-0" />
 			Rosé Pine
@@ -216,7 +216,23 @@ let defaultGroups: Group[] = [
 				{defaultGroups}
 				{searchGroups}
 				{repoSlugs}
-			/>
+			>
+				<button
+					slot="fallback"
+					type="button"
+					class="button button-ghost button-touch"
+					aria-hidden="true"
+					tabindex="-1"
+					disabled
+				>
+					<SearchIcon />
+					<kbd
+						aria-hidden="true"
+						class="rounded-full font-mono text-sm tracking-widest text-subtle max-lg:hidden"
+						>⌘K</kbd
+					>
+				</button>
+			</CommandMenu>
 
 			<Dropdown triggerSize="touch" align="end">
 				<Fragment slot="trigger"><LanguagesIcon /></Fragment>
