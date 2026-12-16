@@ -1,9 +1,9 @@
 {
 	"type": "official",
-	"name": "rose-pine-lxqt",
-	"category": "none",
-	"url": "https://github.com/rose-pine/rose-pine-lxqt",
-	"tags": ["lxqt", "lxqt-theme"],
+	"name": "LXQt",
+	"category": "system",
+	"url": "https://github.com/rose-pine/lxqt",
+	"tags": ["lxqt-theme"],
 	"contributors": [
 		{
 			"name": "hridyansx",

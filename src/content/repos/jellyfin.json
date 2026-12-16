@@ -1,9 +1,9 @@
 {
 	"type": "official",
-	"name": "rose-pine-jellyfin",
-	"category": "none",
-	"url": "https://github.com/rose-pine/rose-pine-jellyfin",
-	"tags": ["jellyfin", "jellyfin-theme"],
+	"name": "Jellyfin",
+	"category": "library",
+	"url": "https://github.com/rose-pine/jellyfin",
+	"tags": ["jellyfin-theme"],
 	"contributors": [
 		{
 			"name": "hridyansx",

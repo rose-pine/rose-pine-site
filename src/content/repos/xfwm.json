@@ -1,9 +1,9 @@
 {
 	"type": "official",
-	"name": "rose-pine-xfwm",
-	"category": "none",
-	"url": "https://github.com/rose-pine/rose-pine-xfwm",
-	"tags": [],
+	"name": "xfwm",
+	"category": "system",
+	"url": "https://github.com/rose-pine/xfwm",
+	"tags": ["xfwm4"],
 	"contributors": [
 		{
 			"name": "hridyansx",
