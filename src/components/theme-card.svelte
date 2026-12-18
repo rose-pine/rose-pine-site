@@ -45,9 +45,7 @@
 					class="mt-0.5 flex items-center gap-1 text-xs font-medium text-subtle"
 				>
 					<UsersIcon size={12} />
-					<span class="pbe-px"
-						>{number} contributor{number == 1 ? "" : "s"}</span
-					>
+					<span>{number} contributor{number == 1 ? "" : "s"}</span>
 				</div>
 			{/snippet}
 			{@render contributors(theme.contributors.length)}
