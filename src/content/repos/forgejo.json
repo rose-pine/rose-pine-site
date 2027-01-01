@@ -1,0 +1,15 @@
+{
+	"type": "official",
+	"name": "Forgejo",
+	"category": "none",
+	"url": "https://github.com/rose-pine/forgejo",
+	"tags": ["css", "forgejo-theme"],
+	"contributors": [
+		{
+			"name": "moisesmorillo",
+			"url": "https://github.com/moisesmorillo",
+			"image": "https://avatars.githubusercontent.com/u/8282983?v=4"
+		}
+	],
+	"updatedAt": "2026-12-27T21:08:18Z"
+}
