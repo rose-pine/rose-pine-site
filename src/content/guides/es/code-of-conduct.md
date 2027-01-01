@@ -132,7 +132,7 @@ versión 2.0, disponible en
 https://www.contributor-covenant.org/es/version/2/0/code_of_conduct.html
 
 Las Guías de Impacto en la Comunidad están inspiradas en la
-[escalera de aplicación del código de conducta de Mozilla](https://github.com/mozilla/diversity).
+[escalera de aplicación del código de conducta de Mozilla](https://github.com/mozilla/inclusion).
 
 [homepage]: https://www.contributor-covenant.org
 
