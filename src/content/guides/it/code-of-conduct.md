@@ -78,7 +78,7 @@ Le guide della comunità seguiranno queste linee guida per determinare le azioni
 
 Questo Codice di Condotta è adattato dal [Contributor Covenant][homepage], versione 2.0, disponibile all'indirizzo https://www.contributor-covenant.org/version/2/0/code-of-conduct.html
 
-Le linee guida all'applicazione sono state ispirate dal [codice di condotta di Mozilla](https://github.com/mozilla/diversity).
+Le linee guida all'applicazione sono state ispirate dal [codice di condotta di Mozilla](https://github.com/mozilla/inclusion).
 
 [homepage]: https://www.contributor-covenant.org
 
